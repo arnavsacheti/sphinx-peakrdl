@@ -128,6 +128,10 @@ PeakRDL-HTML output settings
     ``1`` writes it serially, and ``0`` uses all available CPUs. Each worker
     needs extra memory, and ``4`` captures most of the speedup.
 
+    Parallel rendering is only supported on Linux. On other platforms, values
+    other than ``1`` print a warning and the output is written serially.
+    Requires PeakRDL-HTML 2.13 or later.
+
     This is separate from Sphinx's own ``-j`` option, which does not
     parallelize the PeakRDL-HTML export.
 
